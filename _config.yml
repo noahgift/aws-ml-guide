@@ -131,7 +131,6 @@ collections:
 # to override the default setting.
 exclude:
 - scripts/
-- TEMPLATE/
 - Gemfile
 - Gemfile.lock
 - node_modules
