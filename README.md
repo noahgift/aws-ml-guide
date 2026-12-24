@@ -52,7 +52,7 @@ His most recent online courses are:
 
 Mailing List and Newsletter:
 
-*   [Get the latest content and updates from Pragmatic AI Labs:  Subscribe to the mailing list!](https://newsletter.paiml.com/social)
+*   [Get the latest content and updates from Pragmatic AI Labs:  Subscribe to the mailing list!](https://ds500.paiml.com/mailing)
 
 <!-- funnel:start -->
 ---
